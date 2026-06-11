@@ -1,0 +1,29 @@
+/* Ajuste para evitar que a Navbar fixa cubra o topo do conteúdo */
+body {
+    padding-top: 70px;
+}
+
+/* Controle de dimensões das imagens dos cards de serviços */
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Estilização interna do carrossel */
+.carousel-item {
+    min-height: 350px;
+}
+
+.format-italic {
+    font-style: italic;
+}
+
+/* Limitador de largura para centralizar o formulário */
+.container-form {
+    max-width: 600px;
+}
+
+/* Suavização de scroll para links âncoras da navbar */
+html {
+    scroll-behavior: smooth;
+}

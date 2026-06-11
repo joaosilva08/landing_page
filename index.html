@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechFix - Assistência Técnica Especializada</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#">
+                <i class="bi bi-cpu-fill me-2"></i>TechFix
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="bg-light py-5 border-bottom">
+        <div class="container py-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <h1 class="display-4 fw-bold text-dark mb-3">Assistência Técnica Especializada em Smartphones e Notebooks</h1>
+                    <p class="lead text-muted mb-4">Seu dispositivo quebrou? Nós consertamos com rapidez, peças de alta qualidade e garantia certificada. Venha fazer um orçamento!</p>
+                    <div class="d-grid gap-3 d-md-flex justify-content-md-start">
+                        <a href="#contato" class="btn btn-primary btn-lg px-4 me-md-2 fw-bold">Solicitar Orçamento</a>
+                        <button class="btn btn-outline-secondary btn-lg px-4" data-bs-toggle="modal" data-bs-target="#modalSaibaMais">Saber Mais</button>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="tech.png">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="servicos" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Nossos Serviços</h2>
+                <p class="text-muted">Soluções rápidas e precisas para os seus principais aparelhos</p>
+            </div>
+            
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=400&q=80" class="card-img-top" alt="Conserto de Smartphone">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Conserto de Smartphones</h5>
+                            <p class="card-text text-muted flex-grow-1">Troca de tela quebrada, substituição de bateria viciada, reparo em conectores de carga e recuperação de aparelhos molhados.</p>
+                            <button class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#modalOrcamentoRapido">Orçamento Rápido</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=400&q=80" class="card-img-top" alt="Manutenção de Notebook">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Manutenção de Notebooks</h5>
+                            <p class="card-text text-muted flex-grow-1">Formatação, limpeza interna preventiva, troca de teclado, reparo de carcaças/dobradiças e substituição de telas.</p>
+                            <button class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#modalOrcamentoRapido">Orçamento Rápido</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1591405351990-4726e331f141?auto=format&fit=crop&w=400&q=80" class="card-img-top" alt="Upgrade de SSD">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Upgrade de Hardware</h5>
+                            <p class="card-text text-muted flex-grow-1">Deixe seu computador antigo até 10x mais rápido com a instalação de SSDs de alta velocidade e expansão de memória RAM.</p>
+                            <button class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#modalOrcamentoRapido">Orçamento Rápido</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="depoimentos" class="bg-light py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Quem Já Usou, Recomenda</h2>
+                <p class="text-muted">Veja o feedback dos nossos clientes satisfeitos</p>
+            </div>
+            
+            <div id="carouselDepoimentos" class="carousel slide shadow" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselDepoimentos" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselDepoimentos" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                </div>
+                <div class="carousel-inner rounded">
+                    <div class="carousel-item active bg-dark text-white p-5 text-center">
+                        <div class="py-5">
+                            <i class="bi bi-chat-quote-fill display-4 text-primary mb-3"></i>
+                            <p class="fs-4 format-italic">"Troquei a tela do meu celular em menos de 2 horas! Atendimento impecável e preço justo."</p>
+                            <h5 class="fw-bold mt-4">Mariana Silva</h5>
+                            <span class="text-secondary">Cliente via Google</span>
+                        </div>
+                    </div>
+                    <div class="carousel-item bg-dark text-white p-5 text-center">
+                        <div class="py-5">
+                            <i class="bi bi-chat-quote-fill display-4 text-primary mb-3"></i>
+                            <p class="fs-4 format-italic">"Meu notebook de trabalho estava travando muito. Fizeram a limpeza e colocaram um SSD. Ficou novo!"</p>
+                            <h5 class="fw-bold mt-4">Carlos Eduardo</h5>
+                            <span class="text-secondary">Cliente via WhatsApp</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselDepoimentos" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselDepoimentos" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Próximo</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-5">
+        <div class="container container-form">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Fale Conosco</h2>
+                <p class="text-muted">Preencha o formulário abaixo para testar o envio real da mensagem</p>
+            </div>
+            
+            <form action="https://api.web3forms.com/submit" method="POST" class="needs-validation" novalidate>
+                
+                <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+                
+                <input type="hidden" name="redirect" value="https://web3forms.com/success">
+
+                <div class="mb-3">
+                    <label for="nome" class="form-label fw-bold">Nome Completo</label>
+                    <input type="text" name="Nome do Cliente" class="form-control" id="nome" placeholder="Ex: João Silva" required>
+                    <div class="invalid-feedback">Por favor, insira seu nome.</div>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label fw-bold">E-mail para Contato</label>
+                    <input type="email" name="Email de Contato" class="form-control" id="email" placeholder="nome@exemplo.com" required>
+                    <div class="invalid-feedback">Insira um e-mail válido.</div>
+                </div>
+                <div class="mb-3">
+                    <label for="aparelho" class="form-label fw-bold">Tipo de Aparelho</label>
+                    <select name="Aparelho Selecionado" class="form-select" id="aparelho" required>
+                        <option value="" selected disabled>Escolha uma opção...</option>
+                        <option value="smartphone">Smartphone / Celular</option>
+                        <option value="notebook">Notebook / Laptop</option>
+                        <option value="outro">Outros</option>
+                    </select>
+                    <div class="invalid-feedback">Selecione o tipo de aparelho.</div>
+                </div>
+                <div class="mb-3">
+                    <label for="mensagem" class="form-label fw-bold">Descreva o Defeito</label>
+                    <textarea name="Defeito Relatado" class="form-control" id="mensagem" rows="4" placeholder="Ex: Tela trincada, não liga, bateria estufada..." required></textarea>
+                    <div class="invalid-feedback">Por favor, descreva brevemente o problema.</div>
+                </div>
+                <div class="d-grid">
+                    <button type="submit" class="btn btn-primary btn-lg">Enviar Mensagem por E-mail</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container text-center text-md-start">
+            <div class="row text-center text-md-start">
+                <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 fw-bold text-primary">TechFix</h5>
+                    <p>Sua parceira de confiança para reparos rápidos e eficientes de hardware e software.</p>
+                </div>
+                <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 fw-bold text-primary">Links Úteis</h5>
+                    <p><a href="#inicio" class="text-white text-decoration-none">Início</a></p>
+                    <p><a href="#servicos" class="text-white text-decoration-none">Serviços</a></p>
+                    <p><a href="#contato" class="text-white text-decoration-none">Contato</a></p>
+                </div>
+                <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 fw-bold text-primary">Contato</h5>
+                    <p><i class="bi bi-geo-alt-fill me-2"></i> Av. Principal, 1000 - Centro</p>
+                    <p><i class="bi bi-telephone-fill me-2"></i> (11) 99999-8888</p>
+                    <p><i class="bi bi-envelope-fill me-2"></i> suporte@techfix.com</p>
+                </div>
+            </div>
+            <hr class="mb-4">
+            <div class="row align-items-center">
+                <div class="col-md-7 col-lg-8">
+                    <p class="text-center text-md-start">© 2026 TechFix Inc. Todos os direitos reservados.</p>
+                </div>
+                <div class="col-md-5 col-lg-4">
+                    <div class="text-center text-md-end">
+                        <ul class="list-unstyled list-inline">
+                            <li class="list-inline-item"><a href="#" class="btn-floating btn-sm text-white fs-4"><i class="bi bi-facebook"></i></a></li>
+                            <li class="list-inline-item"><a href="#" class="btn-floating btn-sm text-white fs-4"><i class="bi bi-instagram"></i></a></li>
+                            <li class="list-inline-item"><a href="#" class="btn-floating btn-sm text-white fs-4"><i class="bi bi-linkedin"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="modalSaibaMais" tabindex="-1" aria-labelledby="modalSaibaMaisLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="modalSaibaMaisLabel">Sobre a TechFix</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Fundada com o objetivo de entregar transparência e agilidade no mercado de tecnologia, a **TechFix** conta com técnicos certificados e laboratório equipado com tecnologia de ponta para diagnosticar e reparar seu smartphone ou notebook.</p>
+                    <p>**Diferenciais:** Garantia de 90 dias, peças originais/homologadas e opção de leva-e-traz.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalOrcamentoRapido" tabindex="-1" aria-labelledby="modalOrcamentoLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="modalOrcamentoLabel">Solicitação Iniciada!</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Para agilizar seu atendimento, role a página um pouco mais para baixo e preencha o nosso **Formulário de Contato**. Nossa equipe responderá em até 30 minutos via e-mail ou WhatsApp.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Entendido</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
